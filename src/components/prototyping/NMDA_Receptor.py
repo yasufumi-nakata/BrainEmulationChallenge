@@ -75,7 +75,7 @@ class NMDA_Receptor(AMPA_Receptor):
 			z=2,		# Valenve of blocking ion (+2 for Mg2+).
 		)->float:
 		R = 8.31446261815324	# Gas constant (in J/(K*mol)).
-		F = 96 485.3321			# Faraday constant (in s*A/mol).
+		F = 96485.3321			# Faraday constant (in s*A/mol).
 		return z*F / (R*T)
 
 	def k_binding_rate(self,

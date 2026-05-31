@@ -35,7 +35,7 @@ class EFP_ElectrodeArray:
         target_region:kgt.Region,
         num_electrodes:int=10,
         sites_per_electrode:int=1,
-        electrode_placement:Placement):
+        electrode_placement:Placement=None):
         self.target_region = target_region
         self.num_electrodes = num_electrodes
         self.sites_per_electrode = sites_per_electrode
